@@ -182,7 +182,7 @@
     <ProjectReference Include="../../../aihappey-responses/AIHappey.Responses.csproj" />
     <ProjectReference Include="../../../aihappey-messages/AIHappey.Messages.csproj" />
     <ProjectReference Include="../../../aihappey-chatcompletions/AIHappey.ChatCompletions.csproj" />
-    <PackageReference Include="PdfPig" Version="0.1.17-alpha-202611100027-21de1" />
+    <PackageReference Include="PdfPig" Version="0.1.17-alpha-202611230028-4a6b5" />
     <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
     <PackageReference Include="System.Data.OleDb" Version="11.0.0" />
     <PackageReference Include="YamlDotNet" Version="18.1.0" />

@@ -15,7 +15,7 @@
     <Content Include="Assets\FishAudio\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="ApplyPatchOpenAILicense.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <PackageReference Include="CommunityToolkit.Labs.WinUI.Controls.Shimmer" Version="0.1.261027-build.2704" />
-    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4365-prerelease" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4392-prerelease" />
     <None Remove="ProviderCatalog\ProviderCatalog.sha256" />
     <None Include="ProviderCatalog\ProviderCatalog.sha256" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" TargetPath="ProviderCatalog.sha256" />
     <EmbeddedResource Include="AgentProviderDefaults.json" LogicalName="Desktop.AgentProviderDefaults" />
@@ -24,13 +24,13 @@
     <!-- x:Uid in this library resolves through the library's native resource scope. -->
     <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.3.260402-preview2" />
     <PackageReference Include="Flags.Icons.WinUi" Version="3.4.3" />
-    <PackageReference Include="FluentIcons.WinUI" Version="2.2.345" />
+    <PackageReference Include="FluentIcons.WinUI" Version="2.2.346-ci" />
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.6.6-experimental" />
     <PackageReference Include="CommunityToolkit.Labs.WinUI.Controls.MarkdownTextBlock" Version="0.1.261027-build.2704" />
-    <PackageReference Include="PdfPig" Version="0.1.17-alpha-202611100027-21de1" />
+    <PackageReference Include="PdfPig" Version="0.1.17-alpha-202611230028-4a6b5" />
     <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
-    <PackageReference Include="SIPSorcery.OpenAI.Realtime" Version="10.0.18-pre" />
-    <PackageReference Include="SIPSorceryMedia.Windows" Version="10.0.18-pre" />
+    <PackageReference Include="SIPSorcery.OpenAI.Realtime" Version="10.0.19-pre" />
+    <PackageReference Include="SIPSorceryMedia.Windows" Version="10.0.19-pre" />
     <PackageReference Include="System.Data.OleDb" Version="11.0.0" />
     <PackageReference Include="YamlDotNet" Version="18.1.0" />
     <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="11.0.0" />

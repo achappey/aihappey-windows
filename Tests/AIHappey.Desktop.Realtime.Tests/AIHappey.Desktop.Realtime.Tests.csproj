@@ -20,7 +20,7 @@
     <Compile Include="../../Core/AIHappey.Desktop.Core/GoogleRealtimeSession.cs" Link="Core/GoogleRealtimeSession.cs" />
     <Compile Include="../../Core/AIHappey.Desktop.Core/TranscriptionWebSocketSession.cs" Link="Core/TranscriptionWebSocketSession.cs" />
     <Compile Include="../../Core/AIHappey.Desktop.Core/RealtimeTranscriptionSession.cs" Link="Core/RealtimeTranscriptionSession.cs" />
-    <PackageReference Include="SIPSorcery.OpenAI.Realtime" Version="10.0.18-pre" />
-    <PackageReference Include="SIPSorceryMedia.Windows" Version="10.0.18-pre" />
+    <PackageReference Include="SIPSorcery.OpenAI.Realtime" Version="10.0.19-pre" />
+    <PackageReference Include="SIPSorceryMedia.Windows" Version="10.0.19-pre" />
   </ItemGroup>
 </Project>
